@@ -918,7 +918,7 @@ wheels = [
 
 [[package]]
 name = "remove-ai-watermarks"
-version = "0.73.0"
+version = "0.78.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "c2pa-python", version = "0.38.1", source = { registry = "https://pypi.org/simple" }, marker = "sys_platform == 'linux'" },
@@ -928,9 +928,9 @@ dependencies = [
     { name = "pillow" },
     { name = "python-dotenv" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/96/8a/899eec277a4f1ef547ed9cf97311e226884e711c0d15055ea941b9a26115/remove_ai_watermarks-0.73.0.tar.gz", hash = "sha256:2cd60bafdab9c2c8b52d66aeb6028cf06b999fe939f7e2a1234f6cf9750ef7d7", size = 931763, upload-time = "2026-11-23T05:42:30.763Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d9/23/0f2afe896c1f0f4482251df78533757b43734420caa3621dd5053ebe085d/remove_ai_watermarks-0.78.0.tar.gz", hash = "sha256:24973ecd3048dde4356827e60b005ba5a440bb765e7ce0d3671ea156510bb6be", size = 956111, upload-time = "2026-11-30T01:46:58.69Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/06/08/ff89c82247db7baa7bfdcae46d410c920a34037cc71adced3f73308a0b0b/remove_ai_watermarks-0.73.0-py3-none-any.whl", hash = "sha256:ba445ae25c25969fdf60d89fdb69d6b0085d4334cde79f4b8695684d5708a3f2", size = 1006897, upload-time = "2026-11-23T05:42:29.254Z" },
+    { url = "https://files.pythonhosted.org/packages/6e/a9/85446a5eaf48b280b43bdd4f8bbbcf14c8828673b5266ff4ed86cacb8b8f/remove_ai_watermarks-0.78.0-py3-none-any.whl", hash = "sha256:9a8f60c18329537c65fd8fc3bcb50881a0bd511b9a5c916393fb9ccd962219a5", size = 1030765, upload-time = "2026-11-30T01:46:56.953Z" },
 ]
 
 [package.optional-dependencies]
@@ -965,7 +965,7 @@ requires-dist = [
     { name = "pillow", specifier = ">=12,<13" },
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=9.0.3,<10" },
     { name = "python-multipart", specifier = ">=0.0.9" },
-    { name = "remove-ai-watermarks", extras = ["visible"], specifier = "==0.73.0" },
+    { name = "remove-ai-watermarks", extras = ["visible"], specifier = "==0.78.0" },
     { name = "uvicorn", extras = ["standard"], specifier = ">=0.30,<1" },
 ]
 provides-extras = ["dev"]
