@@ -7,7 +7,7 @@ dependencies = [
     "fastapi>=0.115,<1",
     "pillow>=12,<13",
     "python-multipart>=0.0.9",
-    "remove-ai-watermarks[visible]==0.78.0",
+    "remove-ai-watermarks[visible]==0.83.5",
     "uvicorn[standard]>=0.30,<1",
 ]
 
